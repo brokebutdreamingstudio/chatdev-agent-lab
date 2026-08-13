@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openrouter/qwen/qwen3-coder:free",
+  "provider": {
+    "nvidia": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "NVIDIA BUILD",
+      "options": {
+        "baseURL": "https://integrate.api.nvidia.com/v1",
+        "apiKey": "{env:NVIDIA_API_KEY}"
+      },
+      "models": {
+        "qwen/qwen2.5-coder-32b-instruct": { "name": "Qwen2.5 Coder 32B" }
+      }
+    },
+    "bytez": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Bytez",
+      "options": {
+        "baseURL": "https://api.bytez.com/v2/openai/v1",
+        "apiKey": "{env:BYTEZ_API_KEY}"
+      },
+      "models": {}
+    }
+  }
+}
